@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1350" width="1080" height="1350">
+  <defs>
+    <linearGradient id="topDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#03261C" />
+      <stop offset="60%" stop-color="#053B2C" />
+      <stop offset="100%" stop-color="#0A5C36" />
+    </linearGradient>
+    <linearGradient id="whiteBody" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="100%" stop-color="#F4FAF6" />
+    </linearGradient>
+    <linearGradient id="limeAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#84CC16" />
+      <stop offset="50%" stop-color="#A3E635" />
+      <stop offset="100%" stop-color="#BEF264" />
+    </linearGradient>
+    <linearGradient id="ringAccent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#064E3B" />
+      <stop offset="50%" stop-color="#15803D" />
+      <stop offset="100%" stop-color="#84CC16" />
+    </linearGradient>
+  </defs>
+
+  <!-- Crisp white poster canvas -->
+  <rect width="1080" height="1350" fill="url(#whiteBody)" />
+
+  <!-- Top dark green header block -->
+  <path d="M0,0 L1080,0 L1080,455 Q540,515 0,455 Z" fill="url(#topDark)" />
+  <rect x="0" y="0" width="1080" height="16" fill="url(#limeAccent)" />
+
+  <!-- Subtle dark-green geometric decorations -->
+  <circle cx="95" cy="110" r="145" fill="#A3E635" opacity="0.06" />
+  <circle cx="995" cy="145" r="160" fill="#FFFFFF" opacity="0.04" />
+  <circle cx="110" cy="1085" r="185" fill="#064E3B" opacity="0.045" />
+  <circle cx="975" cy="1115" r="195" fill="#84CC16" opacity="0.075" />
+
+  <!-- Outer subtle frame -->
+  <rect x="30" y="30" width="1020" height="1290" rx="34" fill="none" stroke="#84CC16" stroke-opacity="0.28" stroke-width="3" />
+
+  <!-- Top Campaign Title & Crest -->
+  <g transform="translate(540, 152)" text-anchor="middle">
+    <circle cx="-82" cy="-68" r="8" fill="#A3E635" />
+    <rect x="38" y="-75" width="13" height="13" transform="rotate(45 44.5 -68.5)" fill="#A3E635" />
+    <rect x="82" y="-77" width="12" height="12" transform="rotate(45 88 -71)" fill="#FFFFFF" opacity="0.9" />
+    <rect x="103" y="-77" width="12" height="12" transform="rotate(45 109 -71)" fill="#A3E635" />
+
+    <text
+      x="0"
+      y="0"
+      font-family="'Outfit', 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif"
+      font-size="94"
+      font-weight="900"
+      letter-spacing="-2.5"
+    >
+      <tspan fill="#FFFFFF">in</tspan><tspan fill="#A3E635">thilaq</tspan>
+    </text>
+
+    <text
+      x="0"
+      y="42"
+      font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif"
+      font-size="22"
+      font-weight="800"
+      fill="#ECFDF5"
+      letter-spacing="2"
+    >
+      MSF OMASSERY PANCHAYATH
+    </text>
+  </g>
+
+  <rect x="435" y="218" width="210" height="6" rx="3" fill="url(#limeAccent)" />
+
+  <!-- Decorative portrait ring centered at (540, 510) matching default photo config -->
+  <circle cx="540" cy="510" r="242" fill="#A3E635" opacity="0.16" />
+  <circle cx="540" cy="510" r="222" fill="#FFFFFF" stroke="url(#ringAccent)" stroke-width="11" />
+
+  <!-- Side lime diamond motifs -->
+  <rect x="268" y="498" width="16" height="16" transform="rotate(45 276 506)" fill="#064E3B" opacity="0.7" />
+  <rect x="796" y="498" width="16" height="16" transform="rotate(45 804 506)" fill="#84CC16" />
+
+  <!-- Clean white spotlight card for Name, Position & Unit -->
+  <rect x="96" y="762" width="888" height="232" rx="28" fill="#FFFFFF" stroke="#064E3B" stroke-opacity="0.14" stroke-width="2.5" />
+  <rect x="440" y="762" width="200" height="6" rx="3" fill="url(#limeAccent)" />
+
+  <!-- Youth motto -->
+  <text
+    x="540"
+    y="1072"
+    text-anchor="middle"
+    font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif"
+    font-size="25"
+    font-weight="700"
+    fill="#1E3A2F"
+    letter-spacing="0.4"
+  >
+    Empowering Youth Leadership &amp; Campus Movement
+  </text>
+
+  <!-- Bottom Dark Green + Lime Banner -->
+  <rect x="84" y="1142" width="912" height="98" rx="24" fill="url(#topDark)" />
+  <rect x="84" y="1142" width="912" height="7" rx="3.5" fill="url(#limeAccent)" />
+  <text
+    x="540"
+    y="1203"
+    text-anchor="middle"
+    font-family="'Outfit', 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif"
+    font-size="29"
+    font-weight="800"
+    fill="#FFFFFF"
+    letter-spacing="2.4"
+  >
+    MSF OMASSERY PANCHAYATH COMMITTEE
+  </text>
+
+  <text
+    x="540"
+    y="1288"
+    text-anchor="middle"
+    font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif"
+    font-size="18"
+    font-weight="800"
+    fill="#064E3B"
+    letter-spacing="3.2"
+  >
+    #INTHILAQ  •  RISE WITH PURPOSE
+  </text>
+</svg>

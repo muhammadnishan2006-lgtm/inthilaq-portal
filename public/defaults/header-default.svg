@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420">
+  <defs>
+    <linearGradient id="heroBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#03261C" />
+      <stop offset="55%" stop-color="#053B2C" />
+      <stop offset="100%" stop-color="#0A5C36" />
+    </linearGradient>
+    <linearGradient id="limeBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#A3E635" />
+      <stop offset="50%" stop-color="#84CC16" />
+      <stop offset="100%" stop-color="#BEF264" />
+    </linearGradient>
+    <pattern id="gridPattern" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M 48 0 L 0 0 0 48" fill="none" stroke="#FFFFFF" stroke-opacity="0.045" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="420" fill="url(#heroBg)" />
+  <rect width="1200" height="420" fill="url(#gridPattern)" />
+
+  <!-- Dynamic geometric youth campaign accents -->
+  <circle cx="95" cy="365" r="175" fill="#A3E635" opacity="0.08" />
+  <circle cx="1110" cy="70" r="190" fill="#A3E635" opacity="0.07" />
+  <circle cx="1020" cy="340" r="95" fill="#FFFFFF" opacity="0.05" />
+  <path d="M0,375 Q320,318 650,362 T1200,340 L1200,420 L0,420 Z" fill="#021D15" opacity="0.48" />
+
+  <!-- Top & bottom lime energy strips -->
+  <rect x="0" y="0" width="1200" height="8" fill="url(#limeBar)" />
+  <rect x="0" y="412" width="1200" height="8" fill="url(#limeBar)" />
+
+  <!-- Decorative corner diamond lattice -->
+  <g fill="#A3E635" opacity="0.32">
+    <rect x="58" y="54" width="12" height="12" transform="rotate(45 64 60)" />
+    <rect x="86" y="54" width="12" height="12" transform="rotate(45 92 60)" />
+    <rect x="58" y="82" width="12" height="12" transform="rotate(45 64 88)" />
+    <rect x="1120" y="314" width="12" height="12" transform="rotate(45 1126 320)" />
+    <rect x="1092" y="314" width="12" height="12" transform="rotate(45 1098 320)" />
+    <rect x="1120" y="286" width="12" height="12" transform="rotate(45 1126 292)" />
+  </g>
+
+  <!-- Central Wordmark -->
+  <g transform="translate(600, 194)" text-anchor="middle">
+    <circle cx="-116" cy="-94" r="10" fill="#A3E635" />
+    <rect x="46" y="-102" width="16" height="16" transform="rotate(45 54 -94)" fill="#A3E635" />
+    <rect x="100" y="-104" width="15" height="15" transform="rotate(45 107.5 -96.5)" fill="#FFFFFF" opacity="0.9" />
+    <rect x="125" y="-104" width="15" height="15" transform="rotate(45 132.5 -96.5)" fill="#A3E635" />
+
+    <text
+      x="0"
+      y="0"
+      font-family="'Outfit', 'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif"
+      font-size="116"
+      font-weight="900"
+      letter-spacing="-3"
+    >
+      <tspan fill="#FFFFFF">in</tspan><tspan fill="#A3E635">thilaq</tspan>
+    </text>
+  </g>
+
+  <!-- Committee Pill -->
+  <g transform="translate(600, 272)" text-anchor="middle">
+    <rect x="-235" y="-22" width="470" height="44" rx="22" fill="#FFFFFF" fill-opacity="0.12" stroke="#A3E635" stroke-opacity="0.45" stroke-width="1.5" />
+    <text
+      x="0"
+      y="7"
+      font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif"
+      font-size="20"
+      font-weight="800"
+      fill="#FFFFFF"
+      letter-spacing="1.4"
+    >
+      MSF OMASSERY PANCHAYATH
+    </text>
+  </g>
+
+  <text
+    x="600"
+    y="344"
+    text-anchor="middle"
+    font-family="'Plus Jakarta Sans', 'Segoe UI', Arial, sans-serif"
+    font-size="15"
+    font-weight="700"
+    fill="#BEF264"
+    letter-spacing="4"
+  >
+    YOUTH LEADERSHIP CAMPAIGN &amp; REGISTRATION PORTAL
+  </text>
+</svg>
